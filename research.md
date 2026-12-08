@@ -15,7 +15,7 @@ A large fraction of my research is centered on human population genetics - with 
 
 <ins>**Representative Publications**</ins>
 
-* Yulin Zhang<sup>* &Dagger;</sup>, <strong> Arjun Biddanda<sup>* &Dagger;</sup> </strong>, Sarah A. Johnson, Colm O'Dushlaine, Priya Moorjani<sup>&Dagger;</sup>. (2026) Recovering signatures of archaic introgression using ancestral recombination graphs _Science_ | [Full Text](https://www.science.org/doi/10.1126/science.aef8874) | [Software](https://github.com/YulinZhang9806/trace)  
+* Yulin Zhang<sup>* &Dagger;</sup>, <strong> Arjun Biddanda<sup>* &Dagger;</sup> </strong>, Sarah A. Johnson, Colm O'Dushlaine, Priya Moorjani<sup>&Dagger;</sup>. (2026) Recovering signatures of archaic introgression using ancestral recombination graphs. _Science_ | [Full Text](https://www.science.org/doi/10.1126/science.aef8874) | [Software](https://github.com/YulinZhang9806/trace)  
 * Brian C Zhang, <strong>Arjun Biddanda</strong>, Árni F Gunnarsson, Fergus Cooper, Pier Francesco Palamara. (2023) Biobank-scale inference of ancestral recombination graphs enables genealogy-based mixed model association of complex traits. _Nature Genetics_ | [Full Text](https://www.nature.com/articles/s41588-023-01379-x) | [Software](https://palamaralab.github.io/software/argneedle/)
 * <strong>Arjun Biddanda</strong>, Daniel P Rice, John Novembre. (2020). Geographic patterns of human allele frequency variation - a variant-centric perspective. _eLife_ | [Full Text](https://elifesciences.org/articles/60107) | [Software](https://aabiddanda.github.io/geovar/)
 
@@ -26,13 +26,14 @@ A large fraction of my research is centered on human population genetics - with 
 :width: 300px
 :align: right
 ```
+Nearly half of human conceptions fail to result in a live birth, and errors in chromosome segregation that produce aneuploidy are a leading cause. My work develops statistical models to detect aneuploidy and related chromosomal abnormalities, mainly from preimplantation genetic testing (PGT) of in vitro fertilization (IVF) embryos.
 
-Nearly half of conceptions in humans fail to lead to live birth. A major driver of pregnancy losses are errors in chromosome segregation, resulting in an improper number of chromosomes, or aneuploidy. I have developed statistical models for the analysis of both chromosomal errors and other diverse error types, focusing primarily on interptation of pre-implantation genetic testing (PGT) data from in-vitro fertilization (IVF) embryos. My broader goal is to develop statistical methods to infer a wider spectrum of genetic errors occurring during early development and improve our understanding of the fitness consequences of these errors, where early errors contribute to germline and somatic variation, and parental risk factors --- all to inform precision reproductive health.  
+More broadly, my goal is to build methods that infer the full spectrum of mutations arising in early development. These methods would show how each type of mutation contributes to pregnancy loss and point to parental risk factors that can inform precision reproductive health.
 
 Some active topics of research in this area:
 
 * Improving haplotype-based models for whole-chromosome and segmental aneuploidy detection
-* Mathematical models of negative selection and evolutionary rescue during gestation
+* Mathematical models of negative selection and evolutionary rescue during prenatal development
 
 <ins>**Representative Publications**</ins>
 
