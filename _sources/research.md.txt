@@ -37,7 +37,7 @@ Some active topics of research in this area include:
  
 <ins>**Representative Publications**</ins>
  
-* Sara A. Carioscia<sup>*</sup>, <strong>Arjun Biddanda<sup>*</sup></strong>, Margaret R. Starostik, Xiaona Tang, Eva R. Hoffmann, Zachary P. Demko, Rajiv C. McCoy. (2026) Common variation in meiosis genes shapes human recombination phenotypes and aneuploidy risk. _Nature_ | [Full Text](https://www.nature.com/articles/s41586-025-09964-2)
+* Sara A. Carioscia<sup>* </sup>, <strong>Arjun Biddanda<sup>* </sup></strong>, Margaret R. Starostik, Xiaona Tang, Eva R. Hoffmann, Zachary P. Demko, Rajiv C. McCoy. (2026) Common variation in meiosis genes shapes human recombination phenotypes and aneuploidy risk. _Nature_ | [Full Text](https://www.nature.com/articles/s41586-025-09964-2)
  
  
 ### Theoretical Population Genetics
