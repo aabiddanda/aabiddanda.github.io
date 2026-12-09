@@ -19,14 +19,14 @@
 <link rel="index" title="Index" href="../../../genindex/"><link rel="search" title="Search" href="../../../search/">
         <link rel="canonical" href="https://aabiddanda.github.io/blog/2022/2022-12-15-diaconis-stroock/">
 
-    <link rel="shortcut icon" href="../../../_static/favicon.ico"><!-- Generated with Sphinx 7.4.7 and Furo 2025.12.19 -->
+    <link rel="shortcut icon" href="../../../_static/favicon.ico"><!-- Generated with Sphinx 9.1.1 and Furo 2025.12.19 -->
         <title>Diaconis-Stroock Eigenvalue Bounds for Markov Chain Convergence - Arjun Biddanda</title>
       <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=d111a655" />
     <link rel="stylesheet" type="text/css" href="../../../_static/styles/furo.css?v=7bdb33bb" />
     <link rel="stylesheet" type="text/css" href="../../../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../../../_static/tabs.css?v=4c969af8" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../../../_static/styles/furo-extensions.css?v=8dab3a3b" />
     <link rel="stylesheet" type="text/css" href="../../../_static/css/override.css?v=abf821ba" />
     <link rel="stylesheet" type="text/css" href="https://use.typekit.net/ajj5weq.css" />
@@ -311,13 +311,11 @@
 <p>For the Markov Chain above, we can create a matrix out of the transition probabilities that we move from a starting state to any other state as the following matrix:</p>
 <div class="math-wrapper docutils container">
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\mathbf{P} =\begin{bmatrix}
+\[\begin{split}\mathbf{P} =\begin{bmatrix}
 0.42 &amp; 0.25 &amp; 0.33\\
 0.25 &amp; 0.42 &amp; 0.33\\
 0.33 &amp; 0.33 &amp; 0.33\\
-\end{bmatrix}
-\end{split}\]</div>
+\end{bmatrix}\end{split}\]</div>
 </div>
 <p>Now a natural question to ask is whether if we let this state machine play out over infinite time, would it reach some sort of equilibrium? This equilibrium on the states is the <em>stationary distribution</em> of the markov chain.</p>
 <p>The stationary distribution can be described by a distribution on the states, <span class="math notranslate nohighlight">\(\mathbf{\pi}\)</span>, a column vector that obeys the following equality:</p>
@@ -336,7 +334,7 @@
 <div class="math notranslate nohighlight">
 \[ 1 = \lambda_0 &gt; \lambda_1 \geq ... \geq \lambda_{m-1} \geq -1, \hspace{4pt} m = |\mathbf{P}|\]</div>
 </div>
-<p>From all of the above we have a principled way to compute the stationary distribution of an arbitrary markov chain, supposing that we can calculate an eigen-decomposition of the transition probability matrix.<a class="footnote-reference brackets" href="#id4" id="id1" role="doc-noteref"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></a></p>
+<p>From all of the above we have a principled way to compute the stationary distribution of an arbitrary markov chain, supposing that we can calculate an eigen-decomposition of the transition probability matrix.<a class="footnote-reference brackets" href="#id2" id="id1" role="doc-noteref"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></a></p>
 <p>It is nice that this stationary distribution is solvable, but we can also ask <em>how fast</em> the approach to the stationary distribution is. This is related to the difference between the first and second eigenvalues in the eigen-decomposition or <span class="math notranslate nohighlight">\(| 1 - \lambda_1 |\)</span>. The general idea is that <span class="math notranslate nohighlight">\(\lambda_1\)</span> tells us how fast the largest of the vanishing terms (<span class="math notranslate nohighlight">\(\lambda_i &lt; 1\)</span>) approach 0 and disappear.</p>
 <p>Here we go over some theory and methods that pertain to random walks on graphs (and subsequently Markov Chains) to determine bounds on the value of the second eigenvalue <span class="math notranslate nohighlight">\(\lambda_1\)</span> and providing a bound on the convergence of Markov chains to their stationary distributions.</p>
 </section>
@@ -375,8 +373,7 @@
 <p>From the definitions of <span class="math notranslate nohighlight">\(Var(\phi)\)</span> and <span class="math notranslate nohighlight">\(\kappa\)</span>  we can start our derivation:</p>
 <div class="math-wrapper docutils container">
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\begin{aligned}
+\[\begin{split}\begin{aligned}
 	Var(\phi) &amp;= \frac{1}{2} \sum_{x,y \in X} (\phi(x) - \phi(y))^2\pi(x)\pi(y)\\
 	&amp;\leq \frac{1}{2} \sum_{x,y \in X} |\gamma_{xy}|\pi(x)\pi(y) \sum_{\gamma_{xy} \ni e} Q(e)\phi(e)^2\\
 	&amp;= \frac{1}{2} \sum_{e} \phi(e)^2 Q(e) \sum_{\gamma_{x,y} \ni e } |\gamma_{xy}| \pi(x)\pi(y)\\
@@ -387,8 +384,7 @@
 	&amp;\geq \frac{1}{\kappa}\\
 	\lambda_1 &amp;\leq 1 - \beta_1\\
 	\lambda_1 &amp;\leq 1 - \frac{1}{\kappa}
-\end{aligned}
-\end{split}\]</div>
+\end{aligned}\end{split}\]</div>
 </div>
 <p>Note that while the results above are elegant from a mathematical perspective, for actual practicality this is a little bit tricky since the quantity <span class="math notranslate nohighlight">\(\kappa\)</span> contains terms related to the stationary distribution! However we can bound <span class="math notranslate nohighlight">\(\kappa\)</span> in terms of structural elements of the Markov Chain graph thereby reducing our reliance on knowing the stationary distribution.</p>
 </section>
@@ -403,7 +399,7 @@
       0 &amp; else\\
    \end{cases} \end{split}\]</div>
 </div>
-<p>Due to this uniformity in choosing the next node, the stationary distribution of visiting a node <span class="math notranslate nohighlight">\(x\)</span> is the node’s degree over the total number of edges in the graph <span class="math notranslate nohighlight">\(\pi(x) = \frac{d(x)}{2\|E\|} \)</span> <a class="footnote-reference brackets" href="#id5" id="id2" role="doc-noteref"><span class="fn-bracket">[</span>2<span class="fn-bracket">]</span></a>.</p>
+<p>Due to this uniformity in choosing the next node, the stationary distribution of visiting a node <span class="math notranslate nohighlight">\(x\)</span> is the node’s degree over the total number of edges in the graph <span class="math notranslate nohighlight">\(\pi(x) = \frac{d(x)}{2\|E\|} \)</span> <a class="footnote-reference brackets" href="#id4" id="id3" role="doc-noteref"><span class="fn-bracket">[</span>2<span class="fn-bracket">]</span></a>.</p>
 <p>From there we can define:</p>
 <div class="math-wrapper docutils container">
 <div class="math notranslate nohighlight">
@@ -415,8 +411,7 @@
 <p>We can then adequately bound <span class="math notranslate nohighlight">\(\kappa\)</span> just by properties of the random walk:</p>
 <div class="math-wrapper docutils container">
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\begin{aligned}
+\[\begin{split}\begin{aligned}
 	| \gamma_{xy} |  &amp;= \sum_{e \in \gamma_{xy}} \frac{1}{Q(e)}\\
 	&amp;\leq 2|E|\gamma_* b\\
 	\gamma_* &amp;= max_\gamma |\gamma|\\
@@ -425,20 +420,17 @@
 	&amp;\leq max_e \sum_{e \in \gamma_{xy}} |\gamma_{xy}| \left(\frac{d_*}{2|E|}\right)^2\\
 	&amp;\leq \left(\frac{d_*}{2|E|}\right)^2 2|E|\gamma_* b\\
 	&amp;= \frac{bd_*^2\gamma_*}{2|E|}\\
-\end{aligned}
-\end{split}\]</div>
+\end{aligned}\end{split}\]</div>
 </div>
 <p>The term <span class="math notranslate nohighlight">\(b\)</span> describes the maximum number of paths that pass through the edge, a measure of which edge bottlenecks the graph. The term <span class="math notranslate nohighlight">\( \gamma_* \)</span> simply describes the longest path within the graph (in numbers of edges). <span class="math notranslate nohighlight">\( d_* \)</span> is the maximal degree of any node within the graph.</p>
 <p>From our redefining the upper bound on <span class="math notranslate nohighlight">\(\kappa\)</span> we can turn to our redefinition of the first eigenvalue:</p>
 <div class="math-wrapper docutils container">
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\begin{aligned}
+\[\begin{split}\begin{aligned}
 	\kappa &amp;\leq \frac{bd_*^2\gamma_*}{2|E|}\\
 	\lambda_1 &amp;\leq 1 - \frac{1}{\kappa}\\
 	&amp;\leq 1 - \frac{2|E|}{bd_*^2\gamma_*}
-\end{aligned}
-\end{split}\]</div>
+\end{aligned}\end{split}\]</div>
 </div>
 <p>While the random-walk assumption may not be appropriate for all scenarios, it certainly holds in a large number of them and that is what makes this bound of use in practical scenarios. It also suggests that algorithmic methods to reduce any element of the denominator will result in faster mixing of the Markov-Chain towards stationarity. In principle, one approach is to artifically reduce the prevalence of “hubs” in the network to decrease the maximal degree of a node within the graph <span class="math notranslate nohighlight">\( d_* \)</span> since that value affects the bound with <span class="math notranslate nohighlight">\(\mathcal{O}(d_*^{-2})\)</span>.</p>
 <p>As an experiment, you can see what the effect of different simulated graph structures are on the second eigenvalue bound <span class="math notranslate nohighlight">\(\lambda_1\)</span>. Provided a given graph <span class="math notranslate nohighlight">\(G\)</span>, we can calculate the bounds as mentioned above to check for how close we can get to stationarity. From the brief experiment it appears that graphs where edges are placed according to a uniform probability have a slightly faster mixing rate than “small-world” networks that are randomly generated. For the full notebook details of the specifics of the experiment please see this <a class="reference external" href="https://gist.github.com/aabiddanda/643d71ae881bcb7bd51a53d396286846">gist</a>.</p>
@@ -453,13 +445,11 @@
 <p>The upper bound on the second eigenvalue of a random-walk in an <span class="math notranslate nohighlight">\(n\)</span>-deme island model derived by <a class="reference external" href="https://wakeleylab.oeb.harvard.edu/publications/convergence-island-model-coalescent-process-populations-restricted-migration">Matsen and Wakeley</a> is:</p>
 <div class="math-wrapper docutils container">
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\begin{aligned}
+\[\begin{split}\begin{aligned}
 \kappa &amp;\leq \frac{b\gamma_*d_*}{n}\\
 \lambda_1 &amp;\leq 1 - \frac{1}{\kappa}\\
 &amp;\leq  1 - \frac{n}{b\gamma_*d_*}\\
-\end{aligned}
-\end{split}\]</div>
+\end{aligned}\end{split}\]</div>
 </div>
 <p>Thus we can use the bounds proposed here to compute the upper bound on the convergence to the island model even if there is limited migration (e.g. where some components of the island model are well-connected but limited connectivity between components). Notably, Matsen and Wakeley use this bound to show that there is no dependence on the number of samples, but rather this can be used to show properties of the genealogies when there is an infinite number of demes (<span class="math notranslate nohighlight">\(n \rightarrow \infty\)</span> in our notation).</p>
 <p>The second context was in Markov Chain Monte Carlo (MCMC) sampling distributions that have multiple modes. The primary problem with running a Markov Chain to sample from a multi-modal distribution is that if it gets “stuck” in a mode, it can be difficult to sample outside of the mode because the most likely proposal is to stay within that specific mode of the stationary distribution. In the graph-theoretic sense, it would be like having many small but dense sub-networks and there are very few connections between these small, dense networks so it is very difficult to randomly move between sub-networks. If we review the expression for the eigenvalue bounds that we saw before based on the graph structure we have:</p>
@@ -467,7 +457,7 @@
 <div class="math notranslate nohighlight">
 \[ \lambda_1 \leq 1 - \frac{2|E|}{bd_*^2\gamma_*} \]</div>
 </div>
-<p>These small-world networks have high node density (which increases the maximum degree of the node- <span class="math notranslate nohighlight">\( d_* \)</span>) as well as it being quite difficult to travel between them (increasing the maximum path length - <span class="math notranslate nohighlight">\( \gamma_* \)</span>). These two properties, particularly the increase of the maximum degree, really hurts the rate of convergence to the stationary distribution. To address this problem, one can leverage MCMC algorithms where one runs multiple MCMC chains with different levels of “heat”<a class="footnote-reference brackets" href="#id6" id="id3" role="doc-noteref"><span class="fn-bracket">[</span>3<span class="fn-bracket">]</span></a>. One can also ideally leverage the eigenvalue bounds to set a data-driven establishment of where to set the number of burn-in iterations for MCMC.</p>
+<p>These small-world networks have high node density (which increases the maximum degree of the node- <span class="math notranslate nohighlight">\( d_* \)</span>) as well as it being quite difficult to travel between them (increasing the maximum path length - <span class="math notranslate nohighlight">\( \gamma_* \)</span>). These two properties, particularly the increase of the maximum degree, really hurts the rate of convergence to the stationary distribution. To address this problem, one can leverage MCMC algorithms where one runs multiple MCMC chains with different levels of “heat”<a class="footnote-reference brackets" href="#id6" id="id5" role="doc-noteref"><span class="fn-bracket">[</span>3<span class="fn-bracket">]</span></a>. One can also ideally leverage the eigenvalue bounds to set a data-driven establishment of where to set the number of burn-in iterations for MCMC.</p>
 </section>
 <section id="references">
 <h2>References<a class="headerlink" href="#references" title="Link to this heading">¶</a></h2>
@@ -476,23 +466,23 @@
 <li><p><a class="reference external" href="https://wakeleylab.oeb.harvard.edu/sites/hwpi.harvard.edu/files/wakeleylab/files/matsenandwakeley06.pdf?m=1442935676">Matsen and Wakeley 2006</a></p></li>
 <li><p><a class="reference external" href="https://arxiv.org/abs/math/0703021">Guan &amp; Krone 2007</a></p></li>
 </ul>
+</section>
+</section>
 <hr class="footnotes docutils" />
 <aside class="footnote-list brackets">
-<aside class="footnote brackets" id="id4" role="doc-footnote">
+<aside class="footnote brackets" id="id2" role="doc-footnote">
 <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id1">1</a><span class="fn-bracket">]</span></span>
 <p>In practice most algorithms scale at rates <span class="math notranslate nohighlight">\(\mathcal{O}(n^\omega)\)</span>, where <span class="math notranslate nohighlight">\(2 &lt; \omega \leq 3\)</span>. Even with an iterative algorithm, one would need to perform at least 2 iterations (which run quadratically in the number of matrix entries). For more information on this see this <a class="reference external" href="http://comet.lehman.cuny.edu/vpan/pdf/165.pdf">paper</a></p>
 </aside>
-<aside class="footnote brackets" id="id5" role="doc-footnote">
-<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id2">2</a><span class="fn-bracket">]</span></span>
+<aside class="footnote brackets" id="id4" role="doc-footnote">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id3">2</a><span class="fn-bracket">]</span></span>
 <p>Note that here I am assuming that the graph is undirected and contains no cycles.</p>
 </aside>
 <aside class="footnote brackets" id="id6" role="doc-footnote">
-<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id3">3</a><span class="fn-bracket">]</span></span>
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id5">3</a><span class="fn-bracket">]</span></span>
 <p>“heating” or “tempering” is a technique where you can increase the variance of the proposals to suggest larger jumps (they have a flatter likelihood surface). for more details see <a class="reference external" href="https://en.wikipedia.org/wiki/Parallel_tempering">here</a></p>
 </aside>
 </aside>
-</section>
-</section>
 
         </article>
       </div>
@@ -565,15 +555,15 @@
     </aside>
   </div>
 </div><script src="../../../_static/documentation_options.js?v=d4c685ee"></script>
-    <script src="../../../_static/doctools.js?v=9a2dae69"></script>
-    <script src="../../../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../../_static/scripts/furo.js?v=46bd48cc"></script>
     <script src="../../../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../../../_static/copybutton.js?v=f281be69"></script>
     <script src="../../../_static/tabs.js?v=3ee01567"></script>
-    <script src="../../../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../../_static/design-tabs.js?v=fcb327ea"></script>
     <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
-    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
     <script src="https://www.googletagmanager.com/gtag/js?id=G-ZXEQFEKF68"></script>
     <script src="../../../_static/google_analytics_tracker.js?v=c15d0c3e"></script>
     </body>

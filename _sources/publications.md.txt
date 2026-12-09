@@ -8,11 +8,14 @@
 
 Olivia S. Harringmeyer, <strong> Arjun Biddanda</strong>, Rajiv C. McCoy, Joshua M. Akey. Gene flux shapes diversity and evolution of the ancient 17q21.31 inversion polymorphism. _bioRxiv_ | [Full Text](https://www.biorxiv.org/content/10.64898/2026.09.28.755014v1.abstract)
 
-Ben Jeffrey, Yan Wong,  ...<strong> Arjun Biddanda</strong>, ..., Peter L. Ralph, Jerome Kelleher. Population-scale Ancestral Recombination Graphs with tskit 1.0. _arXiv_ | [Full Text](https://arxiv.org/abs/2602.09649)
 
 ### Peer-Reviewed 
 
 #### 2026
+Kristen E. Schratz, Michael G. Tassia, Sheila Iyer, Eric D. Liu, Stephanie Yan, Arjun Biddanda, Amanda L. Blackford, Rajiv C. McCoy
+, Mary Armanios. Parallel evolution of TERT promoter mutations in human hematopoietic stem cells. _Cell Stem Cell_ | [Full Text](https://www.sciencedirect.com/science/article/pii/S1934590926004376)
+
+Ben Jeffrey, Yan Wong,  ...<strong> Arjun Biddanda</strong>, ..., Peter L. Ralph, Jerome Kelleher. Population-scale Ancestral Recombination Graphs with tskit 1.0. _Nature Methods_ | [Full Text](https://www.nature.com/articles/s41592-026-03325-1)
 
 Yulin Zhang<sup>* &Dagger;</sup>, <strong> Arjun Biddanda<sup>* &Dagger;</sup> </strong>, Sarah A. Johnson, Colm O'Dushlaine, Priya Moorjani<sup>&Dagger;</sup>. Recovering signatures of archaic introgression using ancestral recombination graphs _Science_ | [Full Text](https://www.science.org/doi/10.1126/science.aef8874) | [Software](https://github.com/YulinZhang9806/trace) | [Press](https://news.berkeley.edu/2026/07/30/new-technique-pinpoints-human-dna-inherited-from-ghost-ancestors/)
 
